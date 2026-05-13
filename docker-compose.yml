@@ -1,0 +1,17 @@
+services:
+  panini-digital:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: panini-digital
+    restart: unless-stopped
+    environment:
+      PORT: "8787"
+      MANAGER_DIR: /app/manager
+    ports:
+      - "8787:8787"
+    volumes:
+      - panini-data:/app/backend/data
+
+volumes:
+  panini-data:
