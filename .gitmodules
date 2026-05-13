@@ -1,0 +1,12 @@
+[submodule "Panini2026DigitalBackend"]
+	path = Panini2026DigitalBackend
+	url = https://github.com/nicoriostaurasi/Panini2026DigitalBackend.git
+	branch = main
+[submodule "Panini2026DigitalManager"]
+	path = Panini2026DigitalManager
+	url = https://github.com/nicoriostaurasi/Panini2026DigitalManager.git
+	branch = develop
+[submodule "Panini2026DigitalPlugin"]
+	path = Panini2026DigitalPlugin
+	url = https://github.com/nicoriostaurasi/Panini2026DigitalPlugin.git
+	branch = main
